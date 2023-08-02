@@ -7,7 +7,7 @@ Jusqu'à présent on a 2 sur 5 classes implémentées dans le code, voici la lis
 - ~~Machine.~~ (WIP, interface fonctionnel, mais pas beau).
 - ~~Produits.~~
 
-Pour fin de la semaine on attends d'avoir terminer:
+### Pour fin de la semaine on attends d'avoir terminer:
 - belle interface qui ressemble à un distributeur automatique.
 - avoir séparer et correctement créé les classes.
 - Commencer l'implémentation d'une interface pour le gestionnaire pour ajouter les produits qu'il veut.

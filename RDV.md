@@ -5,4 +5,4 @@ Jusqu'à présent on a 2 sur 5 classes implémenter dans le code, voici la liste
 - Transaction (Implémenté dans le code du GUI mais faut la séparer)
 - Stock
 - -Machine- (WIP, interface fonctionnel, mais pas beau)
-- -Produits-
+- ~~Produits~~

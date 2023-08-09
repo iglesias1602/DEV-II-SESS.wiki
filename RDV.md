@@ -24,12 +24,12 @@ on a concrètement réalisé :
 - le point 4 de projet ( Spécifications des Méthodes et des Classe ) .
 - commencer les tests unitaires .
 -avancer sur l'interface graphique.
-- pusher et merger sur github tout ce qu'on a fait 
+- pusher et merger sur GitHub tout ce qu'on a fait 
 
 ### Pour fin de la semaine on attends d'avoir terminer:
--terminer l'interface graphique ( avec l'interface du gestionnaire aussi).
--se mettre sur la derniére partie production.
--terminer les tests unitaires.
+- terminer l'interface graphique ( avec l'interface du gestionnaire aussi).
+- se mettre sur la dernière partie production.
+- terminer les tests unitaires.
 
 
 

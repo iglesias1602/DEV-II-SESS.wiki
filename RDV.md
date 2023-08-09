@@ -1,3 +1,6 @@
+## 25/07/2023
+
+
 ## 02/08/2023
 Pendant la soirée un a fait un appel sur Discord pour discuter où on est dans le code et montrer aussi nos avancements sur les diagrammes et aussi sur l'interface graphique.
 Jusqu'à présent on a 2 sur 5 classes implémentées dans le code, voici la liste:
@@ -12,3 +15,21 @@ Jusqu'à présent on a 2 sur 5 classes implémentées dans le code, voici la lis
 - avoir séparer et correctement créé les classes.
 - Commencer l'implémentation d'une interface pour le gestionnaire pour ajouter les produits qu'il veut.
 - Affiner les diagrammes pour avoir une représentation correcte de notre projet.
+
+## 06/08/2023
+Le projet  a continué à progresser de manière satisfaisante . En collaboration avec Carlos, nous avons accompli plusieurs étapes, démontrant notre engagement et notre compréhension du projet.
+
+on a concrètement réalisé : 
+- la modification de mvp.
+- le point 4 de projet ( Spécifications des Méthodes et des Classe ) .
+- commencer les tests unitaires .
+-avancer sur l'interface graphique.
+- pusher et merger sur github tout ce qu'on a fait 
+
+### Pour fin de la semaine on attends d'avoir terminer:
+-terminer l'interface graphique ( avec l'interface du gestionnaire aussi).
+-se mettre sur la derniére partie production.
+-terminer les tests unitaires.
+
+
+

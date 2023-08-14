@@ -31,14 +31,14 @@ on a concrètement réalisé :
 - se mettre sur la dernière partie production.
 - terminer les tests unitaires.
 
-13/08/2023
+## 13/08/2023
 
 -terminer tous ce qui est interface graphique
 -terminer les test unitaires.
 -terminer l'uml et le schéma d'architecture 
 
 
-14/08/2023
+## 14/08/2023
 
 - faire un appel discord
 -faires les enregistrement de video et les demandes tlca

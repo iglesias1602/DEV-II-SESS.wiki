@@ -43,3 +43,7 @@ on a concrètement réalisé :
 - faire un appel discord
 - faires les enregistrement de video et les demandes tlca
 
+# Confrontation Éprouvante
+
+
+La réalisation de ce projet s'est avérée extrêmement ardue en raison de la conjonction de divers facteurs tels que l'accumulation de travaux parallèles et la tenue d'autres examens. La complexité de jongler avec ces multiples engagements a créé un défi considérable qui a souvent mis à rude épreuve nos ressources mentales et temporelles. Les nombreuses heures investies dans la recherche, la planification et l'exécution du projet se sont parfois heurtées à des échéances serrées imposées par d'autres obligations académiques. Cette situation a incontestablement ajouté une couche de pression supplémentaire, rendant le processus de réalisation à la fois stimulant et épuisant. Néanmoins, malgré les difficultés rencontrées, cette expérience a permis de développer des compétences cruciales en gestion du temps, en résilience et en adaptation, qui seront indéniablement bénéfiques dans les futurs défis que nous aurons à relever.

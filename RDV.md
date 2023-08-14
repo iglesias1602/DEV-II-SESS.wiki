@@ -1,5 +1,6 @@
 ## 25/07/2023
 
+- partager le travail
 
 ## 02/08/2023
 Pendant la soirée un a fait un appel sur Discord pour discuter où on est dans le code et montrer aussi nos avancements sur les diagrammes et aussi sur l'interface graphique.
